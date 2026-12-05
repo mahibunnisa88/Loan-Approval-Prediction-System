@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Underwrite",
+  "description": "Loan Approval Team Portal for retail underwriting evaluation, applicant loan history, and underwriter decision auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
